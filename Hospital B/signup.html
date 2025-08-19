@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up - Blood Donation Platform</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+</head>
+<body>
+  <div class="auth-container">
+    <div class="auth-sidebar">
+      <h2>Create Your Account</h2>
+    </div>
+    <div class="auth-form signup-form">
+      <form id="signupForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="name" required />
+          </div>
+          <div class="form-group">
+            <label for="age">Your Age</label>
+            <div class="date-input">
+              <input type="text" id="age" name="age" placeholder="date of birth" required />
+              <span class="calendar-icon"><i class="fas fa-calendar"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="gender">Your Gender</label>
+            <input type="text" id="gender" name="gender" placeholder="gender" required />
+          </div>
+          <div class="form-group">
+            <label for="mobile">Your mobile</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="mobile number" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bloodType">Your blood type</label>
+            <input type="text" id="bloodType" name="bloodType" placeholder="blood type" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Your password</label>
+            <div class="password-input">
+              <input type="password" id="password" name="password" placeholder="password" required />
+              <span class="toggle-password"><i class="fas fa-eye-slash"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" placeholder="email" required />
+          </div>
+          <div class="form-group">
+            <label for="confirmPassword">Confirm password</label>
+            <div class="password-input">
+              <input type="password" id="confirmPassword" name="confirmPassword" placeholder="password" required />
+              <span class="toggle-password"><i class="fas fa-eye-slash"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="form-group full-width">
+          <label for="location">Your location</label>
+          <input type="text" id="location" name="location" placeholder="location" required />
+        </div>
+        <button type="submit" class="btn btn-primary"><a href="welcome.html">Sign Up</a></button>
+        <div class="alt-auth">
+          <p>Already have an account? <a href="signin.html">Sign In</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+  // Toggle password visibility
+  const togglePasswordButtons = document.querySelectorAll('.toggle-password');
+  togglePasswordButtons.forEach(button => {
+    button.addEventListener('click', function () {
+      const passwordInput = this.previousElementSibling;
+      const icon = this.querySelector('i');
+
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        icon.classList.remove('fa-eye-slash');
+        icon.classList.add('fa-eye');
+      } else {
+        passwordInput.type = 'password';
+        icon.classList.remove('fa-eye');
+        icon.classList.add('fa-eye-slash');
+      }
+    });
+  });
+
+  // Handle signup form submission
+  const signupForm = document.getElementById('signupForm');
+  if (signupForm) {
+    signupForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value;
+      const age = document.getElementById('age').value;
+      const gender = document.getElementById('gender').value;
+      const mobile = document.getElementById('mobile').value;
+      const bloodType = document.getElementById('bloodType').value;
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirmPassword').value;
+      const location = document.getElementById('location').value;
+
+      if (!fullName || !age || !gender || !mobile || !bloodType || !email || !password || !confirmPassword || !location) {
+        alert('Please fill in all fields');
+        return;
+      }
+
+      if (password !== confirmPassword) {
+        alert('Passwords do not match');
+        return;
+      }
+
+      try {
+        const response = await fetch('http://testpuplish.runasp.net/api/Auth/register', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            fullName,
+            age,
+            gender,
+            mobile,
+            bloodType,
+            email,
+            password,
+            location,
+          }),
+        });
+
+        if (response.ok) {
+          const data = await response.json();
+          alert('Signup successful! Redirecting...');
+          // Save token if returned
+          if (data.token) {
+            localStorage.setItem('token', data.token);
+          }
+          window.location.href = 'welcome.html';
+        } else {
+          const errorData = await response.json();
+          alert('Signup failed: ' + (errorData.message || 'Unknown error'));
+        }
+      } catch (error) {
+        console.error('Network error:', error);
+        alert('Network error occurred');
+      }
+    });
+  }
+});
+
+  </script>
+</body>
+</html>

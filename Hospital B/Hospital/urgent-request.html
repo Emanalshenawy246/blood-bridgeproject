@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bridge - Urgent Request</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <main class="form-page urgent-request">
+        <div class="side-label">
+            <h2>Urgent<br>Request</h2>
+        </div>
+        
+        <div class="form-container">
+            <form id="urgentRequestForm" action="confirmation.html">
+
+                
+                <!-- Self Form Fields for Urgent -->
+                <div id="urgentSelfFormFields">
+                    <div class="form-group">
+                        <label for="urgentLocation">Location</label>
+                        <div class="location-input">
+                            <select id="locationSelf" name="location">
+                                <option value="" disabled selected>Select Location</option>
+                                <option value="location1">Mansoura</option>
+                                <option value="location1">Port Said</option>
+                                <option value="location1">Alex</option>
+                                <option value="location1">Giza</option>
+                                <option value="location2">Cairo</option>
+                            </select>
+                        
+                        </div>
+                    </div>
+                </div>
+                
+
+                
+                <button type="submit" class="submit-btn"><a href="confirmation.html" class="submit-btn">Register Now</a></button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

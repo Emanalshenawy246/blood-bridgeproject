@@ -1,0 +1,445 @@
++<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation Dashboard</title>
+<link rel="stylesheet" href="styleTest.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- <path d="M50 15 C 25 15, 15 40, 30 60 C 40 75, 50 85, 50 85 C 50 85, 60 75, 70 60 C 85 40, 75 15, 50 15" fill="#921515"/> -->
+            </svg>
+        </div>
+        <div class="nav-item active" data-view="dashboard">
+            <!-- <div class="nav-icon">⊞</div> -->
+            <div class="nav-icon"><img src="images/vector1SideBar.png" alt=""></div>
+            <span>Dashboard</span>
+        </div>
+        <div class="nav-item" data-view="requests-details">
+            <!-- <div class="nav-icon">≡</div> -->
+            <div class="nav-icon"><img src="images/vector2SideBar.png" alt=""></div>
+            <span>Requests Details</span>
+        </div>
+        <div class="nav-item" data-view="donations">
+            <!-- <div class="nav-icon">🩸</div> -->
+            <div class="nav-icon"><img src="images/vector3SideBar.png" alt=""></div>
+            <span>Donations</span>
+        </div>
+        <div class="nav-item" data-view="requests">
+            <!-- <div class="nav-icon">📝</div> -->
+            <div class="nav-icon"><img src="images/vector4SideBar.png" alt=""></div>
+            <span>Requests</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <header>
+            <div class="headerLogoNavBar">
+                <img src="images/Our Logo.png" alt="">
+            </div>
+
+            <div class="navigation">
+                <a href="#" class="active">Home</a>
+                <a href="../community/community.html">Community</a>
+            </div>
+            <div class="header-icons">
+                <a href="../grad proj/profile.html"><span class="header-icon"><img src="images/vector1NavBar.png" alt=""></span></a>
+                <span class="header-icon"><img src="images/vector2NavBar.png" alt=""></span>
+                <span class="header-icon"><img src="images/vector3NavBar.png" alt=""></span>
+                <span class="header-icon"><img src="images/vector4NavBar.png" alt=""></span>
+            </div>
+        </header>
+
+<!-- Dashboard View -->
+        <div class="view active" id="dashboard">
+            <h1>My Dashboard</h1>
+            
+            <!-- Stats Cards -->
+            <div class="stats-container">
+                <!-- Hospital Requests Card -->
+                <div class="stat-card">
+                    <div class="stat-title">Total hospital requests this months
+                    <img src="images/vector4SideBar.png" alt="">
+                </div>
+                <div class="Dashboard1style">
+                    <div class="stats-row">
+                        <div class="blood-drop">
+                            <!-- <img src="\assets/vectorBlod.png" alt=""> -->
+                            <span>30</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 50%;"></div>
+                        </div>
+                        <div class="progress-text">Response Rate: 75%</div>
+                    </div>
+                    </div>
+                </div>
+                
+                <!-- Donations Card -->
+                <div class="stat-card">
+                    <div class="stat-title">Total donations this months
+                        <img src="images/vector3SideBar.png" alt="">
+                    </div>
+                    <div class="stats-row">
+                        <div class="blood-drop">
+                            <span>85</span>
+                        </div>
+                        <div class="gauge-container">
+                            <div class="gauge-bg"></div>
+                            <div class="gauge-fill"></div>
+                            <div class="gauge-center">
+                                <div class="gauge-label">Goal</div>
+                                <div class="gauge-value">80%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- New Donors Card -->
+                <div class="stat-card">
+                    <div class="stat-title">New donors this months
+                        <img src="images/vector2SideBar.png" alt="">
+                    </div>
+                    <div class="Dashboard1style">
+                    <div class="stats-row">
+                        <div class="blood-drop">
+                            <span>25</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 45%;"></div>
+                        </div>
+                        <div class="progress-text">Response Rate: 45%</div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+<!-- Chart and Donors Row -->
+            <div class="content-row">
+                <!-- Visitors Chart -->
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <div class="chart-title">Total Visitors</div>
+                        <div class="chart-value">1.5 M</div>
+                    </div>
+                   <div class="chart">
+  <canvas id="visitorsChart" width="800" height="250"></canvas>
+</div>
+
+                </div>
+                
+                <!-- Recent Donors -->
+                <div class="donors-container">
+                    <div class="donors-title">Recent Donors</div>
+                    
+                    <div class="donor-card">
+                        <div class="donor-info">
+                            <div class="donor-avatar">
+                                <img src="images/Chat Account Photo1.png" alt="Ahmed Mohamed">
+                            </div>
+                            <div>
+                                <div class="donor-name">Ahmed Mohamed</div>
+                                <div class="donor-date">16 feb 2025</div>
+                            </div>
+                        </div>
+                        <div class="donor-blood"> <span> O+</span></div>
+                    </div>
+                    
+                    <div class="donor-card">
+                        <div class="donor-info">
+                            <div class="donor-avatar">
+                                <img src="images/Chat Account Photo2.png" alt="Ali Elsayed">
+                            </div>
+                            <div>
+                                <div class="donor-name">Ali Elsayed</div>
+                                <div class="donor-date">16 feb 2025</div>
+                            </div>
+                        </div>
+                        <div class="donor-blood"> <span>AB+ </span></div>
+                    </div>
+                    
+                    <div class="donor-card">
+                        <div class="donor-info">
+                            <div class="donor-avatar">
+                                <img src="images/Chat Account Photo2.png" alt="Menna Mohamed">
+                            </div>
+                            <div>
+                                <div class="donor-name">Menna Mohamed</div>
+                                <div class="donor-date">15 feb 2025</div>
+                            </div>
+                        </div>
+                        <div class="donor-blood"><span>A+</span> </div>
+                    </div>
+                    
+                    <div class="donor-card">
+                        <div class="donor-info">
+                            <div class="donor-avatar">
+                                <img src="images/Chat Account Photo2.png" alt="Mona Ahmed">
+                            </div>
+                            <div>
+                                <div class="donor-name">Mona Ahmed</div>
+                                <div class="donor-date">14 feb 2025</div>
+                            </div>
+                        </div>
+                        <div class="donor-blood"><span> B+</span> </div>
+                    </div>
+                    
+                    <div class="donors-more">See More</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Requests Details View -->
+                <div class="view" id="requests-details">
+                    <h1 class="admin-h1">Requests Details</h1>
+                    <table class="admin-table">
+                        <thead class="admin-thead">
+                        <tr class="admin-tr">
+                            <th>Patient name</th>
+                            <th>Age</th>
+                            <th>Reason</th>
+                            <th>Blood type</th>
+                            <th>Unit (in ml)</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody class="admin-tbody">
+                        <tr class="admin-tr">
+                            <td>Mona</td>
+                            <td>30</td>
+                            <td>Fever</td>
+                            <td>O-</td>
+                            <td>7</td>
+                            <td>13 Feb 2025</td>
+                            <td>
+                                <button class="action-button">Confirm</button>
+                                <button class="action-button">Delete</button>
+                            </td>
+                          </tr>
+                          <tr class="admin-tr">
+                            <td>Ahmed</td>
+                            <td>25</td>
+                            <td>Anemia</td>
+                            <td>B+</td>
+                            <td>2</td>
+                            <td>9 Feb 2025</td>
+                            <td>
+                                <button class="action-button">Confirm</button>
+                                <button class="action-button">Delete</button>
+                            </td>
+                          </tr>
+                          <tr class="admin-tr">
+                            <td>Mohamed</td>
+                            <td>34</td>
+                            <td>cancer</td>
+                            <td>AB+</td>
+                            <td>4</td>
+                            <td>7 Sep 2025</td>
+                            <td>
+                                <button class="action-button">Confirm</button>
+                                <button class="action-button">Delete</button>
+                            </td>
+                          </tr>
+                        </tbody>
+                    </table>
+                </div>
+        
+                <!-- Donations View -->
+                <div class="view" id="donations">
+                    <h1>Donation Details</h1>
+                    <table class="admin-table">
+                        <thead class="admin-thead">
+                          <tr class="admin-tr">
+                            <th>Patient name</th>
+                            <th>Age</th>
+                            <th>Reason</th>
+                            <th>Blood type</th>
+                            <th>Unit (in ml)</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                          </tr>
+                        </thead>
+                        <tbody class="admin-tbody">
+                          <tr class="admin-tr">
+                            <td>Mona</td>
+                            <td>30</td>
+                            <td>Nothing</td>
+                            <td>O-</td>
+                            <td>7</td>
+                            <td>10 Feb 2025</td>
+                            <td>Approved</td>
+                            <td>
+                                <button class="action-button">Delete</button>
+                            </td>
+                          </tr>
+                          <tr class="admin-tr">
+                            <td>Ahmed</td>
+                            <td>25</td>
+                            <td>Nothing</td>
+                            <td>B+</td>
+                            <td>2</td>
+                            <td>9 Feb 2025</td>
+                            <td>Waiting</td>
+                            <td>
+                                <button class="action-button">Delete</button>
+                            </td>
+                          </tr>
+                          <tr class="admin-tr">
+                            <td>Mohamed</td>
+                            <td>34</td>
+                            <td>Nothing</td>
+                            <td>AB-</td>
+                            <td>4</td>
+                            <td>7 Fep 2025</td>
+                            <td>Approved</td>
+                            <td>
+                                <button class="action-button">Delete</button>
+                            </td>
+                          </tr>
+                        </tbody>
+                    </table>
+                </div>
+        
+        <!-- Blood Requests View -->
+                <div class="view" id="requests">
+                    <h1>Blood requests</h1>
+                    <div class="table-container">
+                        <table class="admin-table">
+                            <thead class="admin-thead">
+                                <tr class="admin-tr">
+                                    <th>Patient name</th>
+                                    <th>Age</th>
+                                    <th>Reason</th>
+                                    <th>Blood type</th>
+                                    <th>Unit (in ml)</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="admin-tbody">
+                                <tr class="admin-tr">
+                                    <td>Mona</td>
+                                    <td>30</td>
+                                    <td>Fever</td>
+                                    <td>O+</td>
+                                    <td>3</td>
+                                    <td>10 feb 2025</td>
+                                    <td><span class="status-badge status-approved">Approved</span></td>
+                                    <td>
+                                        <button class="action-button">Delete</button>
+                                    </td>
+                                </tr>
+                                <tr class="admin-tr">
+                                    <td>Ahmed</td>
+                                    <td>25</td>
+                                    <td>Dengu</td>
+                                    <td>B+</td>
+                                    <td>2</td>
+                                    <td>9 feb 2025</td>
+                                    <td><span class="status-badge status-waiting">Waiting</span></td>
+                                    <td>
+                                        <button class="action-button">Delete</button>
+                                    </td>
+                                </tr>
+                                <tr class="admin-tr">
+                                    <td>Mohamed</td>
+                                    <td>34</td>
+                                    <td>Anemia</td>
+                                    <td>AB+</td>
+                                    <td>4</td>
+                                    <td>7 feb 2025</td>
+                                    <td><span class="status-badge status-approved">Approved</span></td>
+                                    <td>
+                                        <button class="action-button">Delete</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+<script src="codejs.js"> </script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const canvas = document.getElementById('visitorsChart');
+  const ctx = canvas.getContext('2d');
+  const width = canvas.width;
+  const height = canvas.height;
+
+  let data = []; // القيم المتغيرة
+  const maxPoints = 30; // عدد النقاط اللي تظهر على الخط
+  const maxValue = 1000;
+
+  // دالة لتوليد قيمة عشوائية بين 200 و900 (كأنها زيارات)
+  const generateRandomValue = () => Math.floor(200 + Math.random() * 700);
+
+  // دالة الرسم المتحرك
+  const drawLiveChart = () => {
+    // تحديث البيانات
+    if (data.length >= maxPoints) data.shift(); // شيل أول عنصر
+    data.push(generateRandomValue());
+
+    // امسح الرسم القديم
+    ctx.clearRect(0, 0, width, height);
+
+    // ارسم خطوط الشبكة الأفقية
+    ctx.beginPath();
+    ctx.strokeStyle = '#eee';
+    const steps = 4;
+    for (let i = 0; i <= steps; i++) {
+      const y = height - (i / steps) * height;
+      ctx.moveTo(0, y);
+      ctx.lineTo(width, y);
+      ctx.fillStyle = '#aaa';
+      ctx.font = '12px Arial';
+      ctx.fillText(i * (maxValue / steps), 5, y - 5);
+    }
+    ctx.stroke();
+
+    // ارسم الخط البياني
+    ctx.beginPath();
+    ctx.strokeStyle = '#921515';
+    ctx.lineWidth = 2;
+
+    const stepX = width / (maxPoints - 1);
+    data.forEach((value, index) => {
+      const x = index * stepX;
+      const y = height - (value / maxValue) * height;
+      if (index === 0) {
+        ctx.moveTo(x, y);
+      } else {
+        ctx.lineTo(x, y);
+      }
+
+      // نقطة
+      ctx.beginPath();
+      ctx.arc(x, y, 3, 0, Math.PI * 2);
+      ctx.fillStyle = '#921515';
+      ctx.fill();
+    });
+
+    ctx.stroke();
+  };
+
+  // تحدث كل ثانية
+  setInterval(drawLiveChart, 1000);
+});
+</script>
+
+</body>
+</html>

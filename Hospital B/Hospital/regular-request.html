@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bridge - Regular Request</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <main class="form-page regular-request">
+        <div class="side-label">
+            <h2>Regular<br>Request</h2>
+        </div>
+        
+        <div class="form-container">
+            <form id="regularRequestForm" action="confirmation.html">
+
+                
+             
+                
+
+                <!-- Others Form Fields (hidden by default) -->
+                <div id="othersFormFields">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="patientName">Patient name</label>
+                            <input type="text" id="patientName" name="patientName">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mobile">Mobile</label>
+                            <input type="tel" id="mobile" name="mobile">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="whyOthers">Why do You need Blood?</label>
+                            <input type="text" id="whyOthers" name="whyOthers">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender">
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="amountOthers">What is the amount you need?</label>
+                            <input type="text" id="amountOthers" name="amountOthers">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bloodType">Blood type</label>
+                            <select id="bloodType" name="bloodType">
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="appointmentOthers">Appointment</label>
+                            <input type="text" id="appointmentOthers" name="appointmentOthers">
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-btn"><a href="confirmation.html" class="submit-btn">Register Now</a></button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

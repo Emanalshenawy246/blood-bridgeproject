@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 100%;
+    
+    height: 100vh;
+    background-color: #711414;
+    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+}
+
+.page {
+    display: flex;
+    width: 100%;
+}
+
+.left-panel {
+    width: 15%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.right-panel {
+     width: 85%;
+    display: flex;
+    justify-content: center;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius:200px;
+    background-color: white;
+    margin: 12px 0px;
+    align-items: center;
+}
+
+.input-group {
+    position: relative;
+    width: 450px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 35px;
+    cursor: pointer;
+    color: #888;
+}
+
+.reset-btn, .get-started-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #8B0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+    position: relative;
+    width: 450px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+.reset-btn:hover, .get-started-btn:hover {
+    background-color: #6B0000;
+}
+
+.success-icon {
+    text-align: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.success-icon .fa-shield-alt {
+    font-size: 100px;
+    color: #8B0000;
+}
+
+.success-icon .fa-check-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 40px;
+}
+
+
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.right-panel p {
+    order: -1; /* يخلي الفقرة تطلع فوق */
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.right-panel h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.get-started-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    text-align: center;
+    background-color:#711414;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.get-started-btn:hover {
+    background-color: #8B0000;
+}
+
+

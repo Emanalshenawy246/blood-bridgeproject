@@ -1,0 +1,465 @@
+/*myrequest*/
+.b-myrequest{
+    background-color: #711414;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.myRequest{
+    width: 100%;
+    height: 100vh;
+   display: flex;
+   
+   
+   
+   
+
+}
+.left1{
+    
+    width: 15%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+.right1 {
+ 
+   
+   width: 85%;
+   background-color: white;
+   border-top-left-radius: 200px;
+   border-bottom-left-radius: 200px;
+   margin: 12px 0px;
+    padding: 20px;
+}
+.right1 ul {
+    background-color: white;
+    display: flex;
+    padding: 20px ;
+    padding-left: 200px;
+    margin-left: 100px;
+   
+}
+
+.right1 li {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+}
+
+.right1 li a {
+    text-decoration: none;
+    margin-right: 50px;
+    margin-bottom: 10px;
+    color: #b6b6b6;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+   
+}
+
+.right1 li a:hover {
+    color: black;
+}
+
+.right1 li a.active {
+    color: black;
+    border-bottom: 3px solid #711414;
+}
+.right1-div1-1,
+.right1-div1-2,
+.right1-div1-3{
+    width: 70%;
+    display: block;
+    padding: 10px 80px;
+    background-color:#f4f4f4 ;
+    margin-left: 10px;
+    margin-top: 20px;
+    margin-left: 100px;
+
+}
+.right1-div1-1 .data,
+.right1-div1-2 .data,
+.right1-div1-3 .data{
+    line-height: 25px;
+  
+
+}
+.right1-div1-1 .data-data,
+.right1-div1-2 .data-data,
+.right1-div1-3 .data-data{
+    font-weight: bold;
+   
+  
+}
+
+
+.right1-div1-1 .data-data-data,
+.right1-div1-2 .data-data-data,
+.right1-div1-3 .data-data-data{
+    color: #7a7a7a;
+    padding-left: 15px;
+    
+
+  
+}
+.right1 > div {
+    display: none;
+}
+/**/
+.status-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.check-icon {
+    background-color: #711414;
+    color: white;
+    font-size: 15px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    text-align: center;
+    display: inline-block;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    position: relative;
+    top: -100px;
+    left: 800px;
+}
+.sign-correct{
+    color: white;
+    position: absolute;
+    top: -5px;
+    left: 3px;
+
+}
+.waitingyy-text {
+    color: #711414;
+    font-weight: bold;
+    font-size: 14px;
+    position: relative;
+    top: -70px;
+    left: 800px;
+}
+
+
+.cancel-btn {
+    padding: 6px 16px;
+    background-color: transparent;
+    border: 1px solid #711414;
+    color: #711414;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+   position: relative;
+   right: 20px;
+}
+
+/*media query*/
+
+
+
+
+/*editaccount*/
+.body-editaccount {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #711414;
+}
+
+.editAccount {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.leftaside {
+    width: 15%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+}
+
+.rightaside {
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form1 {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin-top: 50px;
+}
+
+.rightaside-left, .rightaside-right {
+    width: 45%;
+    margin: 0 2.5%;
+}
+
+.rightaside-left-groub, .rightaside-right-groub {
+    margin-bottom: 30px;
+}
+
+.rightaside-left-groub label, .rightaside-right-groub label, .email-fullwidth label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #711414;
+}
+
+
+.inputClass {
+    position: relative;
+    width: 100%;
+}
+
+
+.input11 {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #711414;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.inputClass i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #711414;
+    cursor: pointer;
+}
+
+
+/*bloodrequest*/
+.body-bloodrequest {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #711414;
+    
+}
+
+.blood-request {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    
+}
+
+.blood-request-left {
+    width: 15%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+   
+    
+}
+
+.blood-request-right {
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 20px;
+   
+   
+   
+}
+
+.blood-request-right-img {
+    position: relative; 
+    
+}
+
+.blood-request-right-img img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 40px 500px;
+}
+
+.blood-request-right-img h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    position: absolute;
+    top: 120px;
+    left: 475px;
+}
+
+.blood-request-right-img h6 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7f7f7f;
+    position: absolute;
+    left: 522px;
+    top: 130px;
+}
+
+.blood-request-right-s1 {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: repeat(6, 45px);
+    margin: 20px;
+    margin-left: 200px;
+    padding: 35px;
+    width: 50%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1), 0 6px 10px rgba(0, 0, 0, 0.08);
+}
+
+.blood-request-right-s1 div span {
+    padding-left: 10px;
+    color: #7f7f7f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.blood-request-right-cancel {
+    background-color: white;
+    color: #711414;
+    border-radius: 10px;
+    border: 1px solid #711414;
+    padding: 7px 40px;
+    margin-top: 35px;
+    margin-left: 380px;
+}
+
+.blood-request-right-donate {
+    margin-left: 25px;
+    color: white;
+    padding: 8px 40px;
+    border-radius: 10px;
+    background-color: #711414;
+    border: none;
+}
+/*meia query*/
+/* 📱 موبايل */
+@media (max-width: 767px) {
+    .blood-request {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .blood-request-left {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 30px 0;
+        font-size: 24px;
+        border-radius: 0;
+    }
+
+    .blood-request-right {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .blood-request-right-img img {
+        width: 100px;
+        height: 100px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    .blood-request-right-img h3,
+    .blood-request-right-img h6 {
+        position: static;
+        text-align: center;
+        margin: 5px 0;
+    }
+
+    .blood-request-right-s1 {
+        margin: 10px auto;
+        padding: 20px;
+        width: 100%;
+        grid-template-rows: repeat(6, auto);
+    }
+
+    .blood-request-right-cancel,
+    .blood-request-right-donate {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        text-align: center;
+    }
+}
+
+
+/* 💻 تابلت */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .blood-request-left {
+        width: 200px;
+        padding-top: 120px;
+        font-size: 26px;
+    }
+
+    .blood-request-right {
+        width: calc(100% - 200px);
+        padding: 20px;
+    }
+
+    .blood-request-right-img img {
+        width: 90px;
+        height: 90px;
+        margin: 30px auto;
+        display: block;
+    }
+
+    .blood-request-right-img h3,
+    .blood-request-right-img h6 {
+        position: static;
+        text-align: center;
+        margin: 5px 0;
+    }
+
+    .blood-request-right-s1 {
+        margin: 20px auto;
+        padding: 30px;
+        width: 90%;
+        grid-template-rows: repeat(6, auto);
+    }
+
+    .blood-request-right-cancel,
+    .blood-request-right-donate {
+        display: inline-block;
+        width: 45%;
+        margin: 10px 2%;
+        text-align: center;
+    }
+}
+

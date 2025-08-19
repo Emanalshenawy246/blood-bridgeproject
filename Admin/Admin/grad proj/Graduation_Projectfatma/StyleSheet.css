@@ -1,0 +1,466 @@
+body{
+    background-color: #711414;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.bigDiv{
+    display: flex;
+    height:100vh;
+}
+
+.leftContent{
+    width: 15%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+
+    /* background-color: aqua; */
+}
+
+.rightContent{
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius:200px;
+    background-color: white;
+
+    margin: 12px 0px;
+}
+
+.informationAboutDonor{
+    background-color: rgb(236, 236, 236);
+    margin-top: 130px;
+    width: 1000px;
+    height: 200px;
+    border-radius: 10px;
+    align-content: center;
+}
+
+.informationAboutDonor table{
+    /* padding: 5px 30px; */
+    margin-left: 100px;
+    border-spacing: 15px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.settingsDives{
+    align-content: center;
+}
+.divSett{
+    display: flex;
+    border-radius: 3px;
+    width: 500px;
+    box-shadow: 1px 5px 5px rgb(215, 214, 214);
+    margin: 15px;
+}
+.photoSett{
+    width: 10%;
+    text-align: center;
+}
+.wordSett{
+    width: 80%;
+    margin-top: 5px;
+    text-shadow:1.5px 1.5px rgb(211, 207, 207) ;
+    font-size: 15px;
+}
+.arrowSett{
+    width: 10%;
+text-align: center;
+}
+/**/
+
+.Setting_PolicyANDPrivacy{
+    width: 630px;
+    align-content: center;
+
+    font-weight: 550;
+    font-size: 16px;
+
+    /* background-color: red; */
+    margin-left: 0px;
+    margin-right: 250px;
+}
+.Setting_PolicyANDPrivacyHeading{
+    color: #711414;
+    font-weight: bold;
+    font-size: 20px;
+}
+.Setting_PolicyANDPrivacy ul{
+    margin-top: 0px;
+    margin-left: 0px;
+}
+
+.Setting_HelpANDSupport{
+    padding-top: 100px;
+}
+.Setting_HelpANDSupportOne{
+    font-size: 18px;
+    font-weight: 400px;
+}
+.Setting_HelpANDSupportOne a {
+    color:#711414 ;
+    text-shadow: 1px 1.5px gray;
+    font-size: 16px;
+}
+.Setting_HelpANDSupportTwo{
+    font-size:24px ;
+    font-weight: bold;
+}
+.Setting_HelpANDSupportThree{
+    font-size: 20px;
+    font-family: 400px;
+
+}
+.Setting_HelpANDSupport form label{
+    color: #711414;
+
+}
+.Setting_HelpANDSupport form input{
+    width: 400px;
+    height: 30px;
+    margin: 10px 0px 20px;
+    padding: 5px 10px;
+    border-radius: 16px ;
+    border-top-color: red;
+    border-right-color: #711414;
+    border-bottom-color: #711414;
+    border-left-color: red;
+}
+
+.Setting_HelpANDSupportBottom{
+    display: flex;
+}
+.Setting_HelpANDSupportBottomLeft{
+    width: 70%;
+}
+.Setting_HelpANDSupportBottomLeft p{
+    font-size: 24px;
+    font-weight: 600px;
+}
+.Setting_HelpANDSupportBottomRight {
+    width: 30%;
+    margin-left: 200px;
+}
+.Setting_HelpANDSupportBottomRight img{
+    width: 300px;
+    height: 250px;
+}
+
+.settingsCoupons{
+    justify-content: center;
+    text-align: center;
+
+}
+.choicesCoupons span{
+    color: #711414;
+    font-size:17px ;
+    font-weight: bold;
+}
+.imageCoupons img{
+    width: 320px;
+    height: 270px;
+    margin-top: 50px;
+}
+.couponsAlfa , .couponsAlmokhtabar , .couponsElmaamal {
+    width: 600px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 1px 5px 5px rgb(199, 198, 198);
+    background-color: white;
+} 
+.couponsAlfa table , .couponsAlmokhtabar table, .couponsElmaamal table{
+    width: 400px;
+    height: 0px;
+}
+.couponsAlmokhtabar{
+    position: relative;
+    top: 10px;
+}
+.couponsElmaamal{
+    position: relative;
+    top: 20px;
+}
+
+.tipsAndFQAs{
+    height: 700px; /*  دا الارتفاع اللي هيبدأ من عنده الاسكرول*/
+    overflow-y: auto;/* علشان يبان الاسكرول الرأسي*/
+    overflow-x: hidden;
+    scrollbar-width: thin; 
+    scrollbar-color: #888 #f8f8f8;
+}
+.tipsDiv , .FAQsDiv {
+    background-color: #f4f4f4;
+    margin-top: 20px;
+    margin-right: 15px;
+    width: 700px;
+    border-radius: 10px;
+    align-content: center;
+    padding-top:5px ;
+    padding-left: 100px;
+    padding-right: 100px;
+    box-shadow: 1px 5px 5px rgb(216, 216, 216);
+}
+.tipsDiv h3 , .FAQsDiv h3{
+    font-size: 20px;
+    font-weight: bold;
+    color: #711414;
+}
+
+
+
+
+.noNotifiRightContent{
+    align-content: center;
+}
+.noNotifiImage{
+    height: 225px;
+    width: 255px;
+    position: relative;
+}
+.noNotifiImage_1{
+    width: 100%;
+    height: 100%;
+}
+.noNotifiImage_2{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    width: 50px;
+    height: 50px;
+}
+.noNotifiImage_3{
+    position: absolute;
+    /* top: 64%;
+    left: 74%; */
+    top: 58%;
+    left: 67%;
+    width: 12px;
+    height: 12px;
+}
+.noNotifiImage_4{
+    width: 2px;
+    height: 2px;
+    position: absolute;
+    top: 58.2%;
+    left: 67.2%;
+}
+.noNotifiImage_5{
+    width: 5px;
+    height: 5px;
+    position: absolute;
+    top: 64%;
+    left: 74%;
+}
+.noNotifiAdress p{
+    font-size: 24px;
+    font-weight: 500px;
+}
+
+
+
+.formForAdminSign{
+    /* background-color: #888; */
+    align-content: center;
+}
+.formForAdminSign form {
+    color: #711414;
+}
+.formForAdminSign form label {
+    font-size: 20px;
+    font-weight: 500;
+}
+.formForAdminSign form input{
+    width: 480px;
+    height: 40px;
+    border: 1px solid #711414;
+    border-radius: 16px;
+    padding-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.formForAdminSign form input::placeholder{
+    /* padding-left: 10px; */
+    color: #711414;
+    font-size: 18px;
+    font-weight: 700;
+    opacity: 0.3;
+}
+.formForAdminSign form button{
+    width: 350px;
+    height: 60px;
+    border: 1px solid #711414;
+    border-radius: 15px;
+    background-color: #711414;
+    font-size: 24px;
+    font-weight: 400px;
+    color: white;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+}
+.formForAdminSign form p{
+    color: black;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+.formForAdminSign form p a{
+    color: #711414;
+    font-size: 20px;
+    font-weight: 400;
+    text-shadow: 2px 2px 2px rgb(188, 185, 185);
+}
+
+.adminProfileRight{
+    /* display: flex; */
+    /* background-color: red; */
+
+    align-content: center;
+}
+.adminProfileImageAndNameAndAddress{
+
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.adminProfileImage{
+    background-color: rgba(244, 244, 244, 0.5);
+    width: 139px;
+    height: 124px;
+    border-radius: 50%;
+    box-shadow: 2px 3px 3px rgb(218, 217, 217);
+}
+.adminProfileImage img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    margin-top: 14px;
+}
+.adminProfileImageAndNameAndAddress h2{
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 0px;
+}
+.adminProfileAddress{
+    display: flex;
+    align-items: center;
+    padding-left: 237px;
+    padding-top: 0px;
+}
+.adminProfileAddress span{
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 0.5;
+    padding-left: 3px;
+}
+.adminProfileNotification{
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.adminProfileNotification span{
+    font-size: 20px;
+    font-weight: 500;
+}
+.adminProfileNotificationImgRectangle{
+    padding-left: 370px;
+    /* width: 78px;
+    height: 36px; */
+}
+.adminProfileNotificationImgEllipse{
+    position: absolute;
+    left: 92.5%;
+    top: 36%;
+}
+
+.adminProfileSettingsDives{
+    align-content: center;
+}
+.divSettAdmin{
+    display: flex;
+    align-items: center;
+    border-radius: 3px;
+    width: 500px;
+    height: 37px;
+    box-shadow: 1px 5px 5px rgb(215, 214, 214);
+    margin: 17px;
+    padding-left: 10px;
+
+}
+.wordSettAdmin{
+    width: 90%;
+    margin-top: 5px;
+    text-shadow:1.5px 1.5px rgb(211, 207, 207) ;
+    font-size: 15px;
+}
+.arrowSettAdmin{
+    width: 10%;
+    text-align: center;
+}
+/*log out*/
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.modal-content p:first-child {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.modal-content p:nth-child(2) {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.modal-buttons button {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#cancelLogout {
+    background-color: white;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+#confirmLogout {
+    background-color: #711414;
+    color: white;
+}

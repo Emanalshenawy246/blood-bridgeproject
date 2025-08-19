@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>createpost</title>
+    <link rel="stylesheet" href="libs/fontawesome/css/all.min.css">
+     <link rel="stylesheet" href="css/Donate.css"> 
+</head>
+<body class="body-createpost">
+    <div class="createpost">
+        <aside class="createpost-left1">
+            Create<div>Post</div>
+        
+        </aside>
+        <aside class="createpost-right1">
+            <div class="createpost-right1-sec1">
+                <img src="images/lailapost.jpg">
+                <h3>Laila Ayman</h3>
+               <div class="createpost-right1-sec1-textarea">
+                <textarea name="createpost" id="post1" placeholder="Write here"></textarea>
+
+               </div>
+
+            </div>
+            <div class="createpost-right1-sec2">
+                <button class="btn6">Share</button>
+                <button class="btn7">Cancel</button>
+
+            </div>
+
+
+        
+        </aside>
+
+    </div>
+    <!-- bytton square -->
+
+    <div class="success-modal" id="successModal">
+        <div class="success-modal-content">
+            <i class="fa-solid fa-check" style="color: white; font-size: 24px;"></i>
+            <p>Your post has now been published</p>
+            <button id="successOkBtn">Ok</button>
+        </div>
+    </div>
+    
+    <script>
+        const shareBtn = document.querySelector('.btn6');
+        const successModal = document.getElementById('successModal');
+        const okBtn = document.getElementById('successOkBtn');
+    
+        shareBtn.addEventListener('click', function(e) {
+            e.preventDefault(); // تمنع السلوك التلقائي
+            successModal.style.display = 'flex'; // تفتح المودال
+        });
+    
+        okBtn.addEventListener('click', function() {
+            successModal.style.display = 'none'; // تقفل المودال
+        });
+    
+        // كمان لو المستخدم ضغط برا البوكس
+        window.addEventListener('click', function(e) {
+            if (e.target === successModal) {
+                successModal.style.display = 'none';
+            }
+        });
+    </script>
+    
+
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

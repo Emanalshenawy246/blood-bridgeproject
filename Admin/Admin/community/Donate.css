@@ -1,0 +1,1525 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+
+.donate{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+   
+}
+.donate-logo img{
+    height: 40px;
+}
+nav ul {
+    display: flex;
+    word-spacing: 25px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #333;
+    font-weight: 600;
+    padding: 5px ;
+    margin: 10px;
+    position: relative;
+}
+
+nav ul li a.active {
+    color: #901c1c;
+}
+
+nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #901c1c;
+}
+
+
+.donate-icons{
+    display: flex;
+    gap: 20px;
+    
+}
+.donate-icons a{
+    color: #901c1c;
+    font-size: 20px;
+    padding: 5px;
+    margin: 10px;
+}
+
+
+.donate-p{
+    padding: 20px;
+    font-size: 20px;
+    margin-left: 15%;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.donate-mid-section{
+    display: flex;
+    width: 100%;
+    margin: 20px auto;
+    margin-left: 15%;
+    
+}
+.donate-mid-section div {
+    margin:0 5px;
+    
+}
+.donate-last1-section{
+    background-color: #d7c4c4;
+     max-width: 1000px;
+    margin: 40px auto;
+   height: 150px;
+   border-radius: 10px;
+
+}
+.photo-heading-img{
+    position: relative;
+}
+.photo-heading-img img{
+    position: absolute;
+    top: 20px;
+    left: 50px;
+}
+.photo-heading-head{
+    position: relative;
+}
+.photo-heading-head .p{
+    position: absolute;
+    top: 14px;
+    left: 105px;
+   font-size: 12px;
+   font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.photo-heading-head h6{
+    position: absolute;
+    top: 14px;
+    left: 105px;
+    color: #6b6262;
+    font-family:Arial, Helvetica, sans-serif ;
+
+}
+.photo-heading-head p{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    font-family:Arial, Helvetica, sans-serif ;
+    font-size: 13px;
+
+}
+.photo-heading-img img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.donate-cancel{
+    margin-top: 100px;
+    margin-left: 70px;
+    color: #711414;
+    border: 1px solid #711414;
+    background-color: #d7c4c4;
+    border-radius: 10px;
+    padding: 5px 30px;
+    
+}
+.donate-donate{
+    margin-left: 25px;
+    color: white;
+    padding: 7px 30px;
+    border-radius: 10px;
+    background-color: #711414;
+    border: none;
+}
+.donate-moredetails{
+    color: #711414;
+    margin-left: 530px;
+    
+}
+.fa-droplet{
+  color: #711414;
+    font-size: 80px;
+}
+.donate-bloodo{
+    margin-top: -165px;
+   padding-left: 850px;
+}
+/*community*/
+.community{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+   
+}
+.community-logo img{
+    height: 80px;
+}
+nav ul {
+    display: flex;
+    word-spacing: 25px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #333;
+    font-weight: 600;
+    padding: 5px ;
+    margin: 10px;
+    position: relative;
+}
+
+nav ul li a.active {
+    color: #901c1c;
+}
+
+nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #901c1c;
+}
+.community-icons{
+    
+    display: flex;
+    gap: 20px;
+    
+
+}
+.community-icons a{
+    color: #901c1c;
+    font-size: 20px;
+    padding: 5px;
+    margin: 10px;
+
+}
+.community-icon .adding{
+    color: #711414;
+    font-size: 40px;
+    background-color: white;
+    margin-left: 300px;
+    margin-top: 20px;
+   
+}
+.community-search{
+    margin-top: 30px;
+    margin-left: 300px;
+
+}
+.community-search-input input{
+    outline: none;
+    border: none;
+
+}
+.community-search-input{
+    border: 1px solid #711414;
+    padding: 10px;
+    border-radius: 15px;
+    width: 75%;
+    padding-left: 20px;
+    
+    
+}
+.fa-magnifying-glass{
+    color: #711414;
+}
+.community-search-input input::placeholder{
+    color:#d9d9d9;
+    padding-left: 15px;
+}
+
+.community-section2{
+    margin-left: 300px;
+    width: 60%;
+    margin-top: 40px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08);
+
+}
+.community-section2-parent{
+   
+    position: relative;
+    height: 150px;
+
+}
+.community-section2-parent img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 100px;
+}
+.community-section2-parent h3{
+    position: absolute;
+    top: 20px;
+    left: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.community-section2-parent .a{
+    position: absolute;
+    top: 35px;
+    left: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7f7f7f;
+    
+}
+.community-section2-parent p{
+    position: absolute;
+    top: 65px;
+    left: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    
+}
+.community-section2-parent .b{
+    position: absolute;
+    top: 120px;
+    left: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7f7f7f;
+    
+}
+.community-section2-parent .fa-comment{
+    color: #711414;
+    position: absolute;
+    top: 120px;
+     right: 200px;
+}
+.community-section2-parent .fa-heart{
+    color: #711414;
+    position: absolute;
+    top: 120px;
+    right: 160px;
+   
+}
+/**/
+.community-section3{
+    margin-left: 300px;
+    width: 60%;
+    margin-top: 40px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08);
+
+}
+.community-section3-parent{
+   
+    position: relative;
+    height: 200px;
+
+}
+.community-section3-parent img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 100px;
+}
+.community-section3-parent h3{
+    position: absolute;
+    top: 20px;
+    left: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.community-section3-parent .a{
+    position: absolute;
+    top: 35px;
+    left: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7f7f7f;
+    
+}
+.community-section3-parent p{
+    position: absolute;
+    top: 65px;
+    left: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    
+}
+.community-section3-parent .b{
+    position: absolute;
+    top: 170px;
+    left: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7f7f7f;
+    
+}
+.community-section3-parent .fa-comment{
+    color: #711414;
+    position: absolute;
+    top: 170px;
+     right: 200px;
+}
+.community-section3-parent .fa-heart{
+    color: #711414;
+    position: absolute;
+    top: 170px;
+    right: 160px;
+   
+}
+
+/**/
+.comment-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5); /* ظل خفيف */
+}
+
+.comment-modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 0;
+    border-radius: 12px;
+    width: 60%;
+    max-width: 700px;
+    height: 500px;
+    position: relative;
+}
+
+.comment-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+}
+
+.comment-close {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/*createpost*/
+
+.body-createpost{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #711414;
+}
+
+.createpost{
+    width: 100%;
+    height: 100vh;
+   display: flex; 
+   
+ 
+  
+   
+   
+
+}
+.createpost-left1{
+    width: 15%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    
+}
+.createpost-right1 {
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 20px;
+    
+    
+}
+.createpost-right1-sec1{
+    display: flex;
+    position: relative;
+   
+  
+}
+.createpost-right1-sec1 img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin: 50px 150px;
+}
+.createpost-right1-sec1 h3{
+    position: absolute;
+    top: 50px;
+    left: 210px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+   
+
+}
+.createpost-right1-sec1 textarea{
+    resize: none;
+    width: 800px;
+    height: 250px;
+    border: none;
+    outline: none;
+}
+.createpost-right1-sec1-textarea{
+    padding: 20px;
+    position: absolute;
+    top: 130px;
+    left: 150px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1), 0px 1px 3px rgba(0, 0, 0, 0.06);
+}
+.createpost-right1-sec1 textarea::placeholder{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7f7f7f;
+    font-size: 15px;
+}
+.createpost-right1-sec2{
+    position: relative;
+}
+.createpost-right1-sec2 .btn1{
+    position: absolute;
+    top: 200px;
+    left: 300px;
+    padding: 12px 190px;
+    white-space: nowrap;
+    border-radius: 10px;
+    background-color: white;
+    border: 2px solid #711414;
+    font-size: 15px;
+    cursor: pointer;
+    
+    
+}
+.createpost-right1-sec2 i{
+    color: #711414;
+    font-size: 20px;
+}
+.createpost-right1-sec2 .btn2{
+    position: absolute;
+    top: 255px;
+    left: 300px;
+    padding: 10px 130px 10px 10px ;
+    white-space: nowrap;
+    border-radius: 10px;
+    background-color: white;
+    border: 2px solid #711414;
+    font-size: 15px;
+    cursor: pointer;
+    
+}
+.createpost-right1-sec2 .btn3{
+    position: absolute;
+    top: 255px;
+    left: 610px;
+    padding: 10px 130px 10px 10px ;
+    white-space: nowrap;
+    border-radius: 10px;
+    background-color: white;
+    border: 2px solid #711414;
+    font-size: 15px;
+    cursor: pointer;  
+}
+
+.createpost-right1-sec2 .btn5{
+    position: absolute;
+    top: 310px;
+    left: 450px;
+    padding: 10px 130px 10px 30px ;
+    white-space: nowrap;
+    border-radius: 10px;
+    background-color: white;
+    border: 2px solid #711414;
+    font-size: 15px;
+    cursor: pointer;  
+}
+.createpost-right1-sec2 .btn6{
+    position: absolute;
+    /*450 310*/
+    top: 390px;   
+    left: 450px;
+    padding: 10px 90px;
+    color: white;
+    background-color: #711414;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.createpost-right1-sec2 .btn7{
+    position: absolute;
+    top: 440px;
+    left: 450px;
+    padding: 10px 90px;
+    color: #711414;
+    background-color: white;
+    border: 2px solid #711414;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/**/
+.success-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-modal-content {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.success-modal-content i {
+    background-color: #711414;
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.success-modal-content p {
+    margin: 0;
+    font-size: 16px;
+    color: black;
+}
+
+.success-modal-content button {
+    background-color: #711414;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    /*comment*/
+
+        
+       
+        .comment-container {
+            background-color: #f5f5f5;
+    
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 30px 80px;
+        }
+        
+        .comment-comment {
+            background-color: #f5f5f5;
+            border-radius: 12px;
+            padding: 20px 80px;
+            margin-bottom: 10px;
+            height: 150px;
+            position: relative;
+        }
+        
+        
+        .comment-img-user-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+        
+        .comment-user-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .comment-timestamp {
+            font-size: 12px;
+            color: #888;
+            position: absolute;
+            top: 40px ;
+            right: 230px;
+            
+        }
+        
+        .comment-text {
+            font-size: 14px;
+            color: #333;
+            position: absolute;
+            top: 80px ;
+            left: 80px;
+        }
+        
+        .comment-actions {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        
+        .comment-reply-btn {
+            font-size: 12px;
+            color: #888;
+            background: none;
+            border: none;
+            cursor: pointer;
+            position: absolute;
+            bottom: 20px ;
+            right: 230px;
+        }
+        
+        .comment-like-btn {
+            color: #711414;
+            background: none;
+            border: none;
+            cursor: pointer;
+            position: absolute;
+            bottom: 20px ;
+            right: 200px;
+        }
+        
+       
+        
+        .comment-liked .comment-like-btn {
+            color: #711414;
+        }
+        
+        .comment-input-container {
+            display: flex;
+            align-items: center;
+            background-color: #ebebeb;
+            padding: 5px;
+            width: 100%;
+           position: absolute;
+           top: 580px ;
+           left: 0px;
+            height: 120px;
+           
+           
+        }
+        
+        .comment-add-btn {
+            border-radius: 50%;
+            color: #711414;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            cursor: pointer;
+            font-size: 30px;
+            margin-right: -80px;
+            padding-left: 40px;
+        }
+        
+        .comment-input {
+           
+            border: none;
+            background: #d9d9d9;
+           width: 80%;
+           padding:20px ;
+           margin-left: 130px;
+          
+            outline: none;
+            border-radius: 30px;
+        }
+        
+        .comment-emoji-btn {
+            background: none;
+            border: none;
+            padding: 8px;
+           margin-left: -50px;
+            cursor: pointer;
+            color: #711414;
+            font-size: 20px;
+        }
+        
+        .comment-send-btn {
+            background: none;
+            border: none;
+            padding: 8px;
+            margin-right: 50px;
+            cursor: pointer;
+            color: #711414;
+            margin-left: 40px;
+        }
+  /*profile*/  
+  
+  .b-profilo {
+    background-color: #711414;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.profile {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.profile-left1 {
+    width: 15%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+}
+
+.profile-right1 {
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 20px;
+}
+
+/* باقي الأنماط للمحتوى الداخلي */
+.profile-right1-sec1 {
+    display: flex;
+    margin-left: 150px;
+}
+
+.profile-right1-sec1-left {
+    margin-top: 80px;
+    position: relative;
+}
+
+.profile-right1-sec1-left-img {
+    width: 90px;
+    height: 85px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.profile-right1-sec1-left img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    position: absolute;
+    left: 10px;
+    bottom: 0;
+}
+
+.profile-right1-sec1-left h6 {
+    color: #7f7f7f;
+    position: absolute;
+    top: 100px;
+    left: 20px;
+}
+
+.profile-right1-sec1-left i {
+    color: #711414;
+    position: absolute;
+    top: 125px;
+}
+
+.profile-right1-sec1-centre {
+    margin-top: 100px;
+    margin-left: 150px;
+}
+
+.profile-right1-sec1-right i {
+    margin-top: 110px;
+    margin-left: 500px;
+    font-size: 40px;
+    color: #711414;
+}
+
+.profile-right1-sec2 {
+    margin-top: 50px;
+    margin-left: 150px;
+}
+
+.profile-right1-sec2-left {
+    width: 130px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #f4f4f4;
+    margin-top: 50px;
+    position: relative;
+}
+
+.profile-right1-sec2-left img {
+    position: absolute;
+    left: -10px;
+    top: -10px;
+}
+
+.profile-right1-sec2-left .p1 {
+    font-weight: 800;
+    color: #711414;
+    position: absolute;
+    font-size: 13px;
+    top: -10px;
+    left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-right1-sec2-left .p2 {
+    font-weight: 800;
+    color: #711414;
+    position: absolute;
+    font-size: 13px;
+    top: 5px;
+    left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-right1-sec2-right {
+    margin-top: -300px;
+    margin-left: 280px;
+}
+
+.profile-right1-sec2-right-dives {
+    background-color: white;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 600px;
+    height: 40px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.profile-right1-sec2-right-dives a {
+    text-decoration: none;
+}
+
+.profile-right1-sec2-right-dives a p {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    left: 10px;
+}
+
+.profile-right1-sec2-right-dives a p span {
+    position: absolute;
+    left: 550px;
+    font-size: 20px;
+}
+
+/**/
+/* تنسيق النافذة المنبثقة للخروج بأسماء مميزة */
+.blood-donation-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.blood-donation-modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.blood-donation-modal-content p:first-child {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.blood-donation-modal-content p:nth-child(2) {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.blood-donation-modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.blood-donation-modal-buttons button {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#bloodDonationCancelLogout {
+    background-color: white;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+#bloodDonationConfirmLogout {
+    background-color: #711414;
+    color: white;
+}
+/*histort*/
+.body-histort{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #711414;
+    
+}
+.history{
+    width: 100%;
+   display: flex;
+   height: 100vh;
+ 
+   
+
+}
+.history-left1{
+   
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    
+}
+.history-right1 {
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 20px;
+   
+}
+.history-right1 ul {
+    margin-bottom: 30px;
+    position: sticky;
+    top: 0;
+    left: 200;
+    bottom: 0;
+    z-index: 999;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    margin-left: 100px;
+   
+}
+
+.history-right1 li {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+}
+
+.history-right1 li a {
+    text-decoration: none;
+    margin-right: 50px;
+    margin-bottom: 10px;
+    color: #b6b6b6;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+   
+}
+
+.history-right1 li a:hover {
+    color: black;
+}
+
+.history-right1 li a.history-active {
+    color: black;
+    border-bottom: 3px solid #711414;
+}
+
+.history-right1-div1-1,
+.history-right1-div1-2,
+.history-right1-div1-3{
+    width: 70%;
+    display: block;
+    padding: 10px 20px;
+    background-color:#f4f4f4 ;
+    margin-left: 150px;
+    margin-top: 10px;
+    position: relative;
+    
+
+    
+}
+.history-right1-div1-1 img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+}
+.history-right1-div1-1 h3{
+    position: absolute;
+    top: -10px;
+    left: 80px;
+}
+.history-right1-div1-1 .lo{
+    position: absolute;
+    top: 10px;
+    left: 80px;
+   
+}
+.history-right1-div1-1 .da{
+    position: absolute;
+    top: 10px;
+    left: 80px;
+    color: #7a7a7a;
+    top: -20px;
+    left: 400px;
+   
+}
+/*change password*/
+.b-changepassword{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #711414;
+}
+.changepassword{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    
+}
+.changepassword-left{
+    color: white;
+    font-weight: bold;
+    width: 15%;
+    height: 100%;
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+.changepassword-right{
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+.changepassword-right-p{
+    position: absolute;
+    top:150px ;
+    left: 400px;
+}
+.changepassword-right-p-span{
+    position: absolute;
+    top:170px ;
+    left: 400px;
+   
+}
+.changepassword-right .form2{
+    margin-top: 50px;
+}
+form .rightaside-groub12{
+    padding: 20px;
+    color: #711414;
+    margin-right: 200px;
+    font-weight: bold;
+   
+   
+}
+.inputClass12{
+    position: relative;
+   
+}
+.changepassword-input{
+    color: #711414;
+   border-top: 1px solid #b88989;
+   border-right: 1px solid #b88989;
+   border-bottom: 1px solid #b88989 ; 
+   border-left: 1px solid #b88989; 
+   outline: none;
+   border-radius: 10px;  
+   padding: 10px 150px 10px 2px;
+}
+.fa-eye-slash{
+    position: absolute;
+    top: 25%;
+    right: 15px;
+    cursor: pointer;
+    visibility: hidden;
+    
+
+}
+.changepassword-fullwidth12{
+    margin-left:80px ;
+ 
+}
+.changepassword-butn button{
+    padding: 8px 50px;
+    color:white ;
+    background-color: #711414;
+    border-radius: 10px;
+}
+.eye-icon{
+    position: absolute;
+    top: 25%;
+    right: 15px;
+    cursor: pointer;
+}
+
+/*media query*/
+/* 📱 للموبايل */
+@media (max-width: 767px) {
+    .changepassword {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .changepassword-left {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 40px 0;
+        font-size: 26px;
+        border-radius: 0;
+    }
+
+    .changepassword-right {
+        margin: 40px auto;
+        width: 90%;
+    }
+
+    form .rightaside-groub12 {
+        padding: 15px;
+    }
+
+    .changepassword-input {
+        width: 100%;
+        padding: 10px 40px 10px 10px;
+        box-sizing: border-box;
+    }
+
+    .eye-icon,
+    .fa-eye-slash {
+        top: 30%;
+        right: 10px;
+    }
+
+    .changepassword-fullwidth12 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .changepassword-butn button {
+        width: 100%;
+    }
+}
+
+
+/* 💻 للتابلت */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .changepassword {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .changepassword-left {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 60px 0;
+        font-size: 28px;
+        border-radius: 0;
+    }
+
+    .changepassword-right {
+        margin: 50px auto;
+        width: 80%;
+    }
+
+    form .rightaside-groub12 {
+        padding: 20px;
+    }
+
+    .changepassword-input {
+        width: 100%;
+        padding: 10px 40px 10px 10px;
+        box-sizing: border-box;
+    }
+
+    .eye-icon,
+    .fa-eye-slash {
+        top: 30%;
+        right: 12px;
+    }
+
+    .changepassword-fullwidth12 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .changepassword-butn button {
+        width: 60%;
+    }
+}
+
+/*charities&hospitals*/
+/* Base styles */
+.charitieshospitals-body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #711414;
+}
+
+/* Main container */
+.charities-hospitals {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* Left sidebar */
+.charities-hospitals-left {
+    width: 15%;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Right content area */
+.charities-hospitals-right {
+    width: 85%;
+    background-color: white;
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+    margin: 12px 0px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Hospital image */
+.charities-hospitals-image {
+    margin-bottom: 20px;
+}
+
+.charities-hospitals-image img {
+    max-width: 450px;
+    border-radius: 8px;
+}
+
+/* Description text */
+.charities-hospitals-right-p {
+    font-size: 17px;
+    text-align: center;
+    color: #333;
+}
+
+/* Details grid */
+.charities-hospitals-parent {
+    display: grid;
+    box-shadow: 2px 6px 11px 1px rgba(0, 0, 0, 0.1);
+    width: 450px;
+    grid-template-columns: auto auto;
+    grid-template-rows: 35px 35px 35px 60px;
+    gap: 0px;
+    background-color: white;
+    box-sizing: border-box;
+    padding: 15px;
+   
+    border-radius: 10px;
+}
+
+.charities-hospitals-parent div {
+    padding-left: 20px;
+    margin-top: 15px;
+    box-sizing: border-box;
+    color: #7f7f7f;
+    display: flex;
+    align-items: center;
+}
+
+.charities-hospitals-parent div img {
+    margin-right: 10px;
+}
+
+/* Donate button */
+.charities-hospitals-btn {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.charities-hospitals-btn button {
+    color: white;
+    background-color: #711414;
+    padding: 12px 80px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.charities-hospitals-btn button:hover {
+    background-color: #8a1a1a;
+}
+/*media query*/
+/* Media Query for Tablets */
+@media (max-width: 768px) {
+    .charities-hospitals {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .charities-hospitals-left {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding-top: 20px;
+        text-align: center;
+        font-size: 24px;
+    }
+
+    .charities-hospitals-right {
+        margin-right: 0;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .charities-hospitals-right-p {
+        font-size: 15px;
+    }
+
+    .charities-hospitals-parent {
+        width: 90%;
+        margin-left: 0;
+        padding-left: 15px;
+        margin-top: 20px;
+    }
+
+    .charities-hospitals-btn {
+        margin-top: 30px;
+        margin-left: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .charities-hospitals-btn button {
+        padding: 10px 60px;
+        font-size: 16px;
+    }
+}
+
+/* Media Query for Mobile Phones */
+@media (max-width: 480px) {
+    .charities-hospitals-left {
+        font-size: 20px;
+        padding-top: 50px;
+    }
+
+    .charities-hospitals-right {
+        margin-top: 10px;
+    }
+
+    .charities-hospitals-right-p {
+        font-size: 14px;
+    }
+
+    .charities-hospitals-parent {
+        width: 100%;
+        padding-left: 10px;
+        margin-top: 15px;
+    }
+
+    .charities-hospitals-btn button {
+        padding: 10px 40px;
+        font-size: 14px;
+    }
+}
+
+
+

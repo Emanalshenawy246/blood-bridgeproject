@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>community</title>
+    <link rel="stylesheet" href="libs/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="Donate.css">
+</head>
+<body>
+    <nav class="community">
+        <div class="community-logo">
+            <img src="images/logo.jpg">
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="../DashbordForAdmain/test2.html">Home</a>
+                    <a href="community.html" class="active">Community</a>
+                </li>
+    
+            </ul>
+    
+
+        </nav>
+        <div class="community-icons">
+    
+            <a href="../DashbordForHospital/hospitalDash.html"><img src="imges/vector1SideBar.png" width="20px" alt=""></a>
+            <a href="../grad proj/profile.html"><img src="images/iconamoon_profile-bold.png" width="30px" alt=""></a>
+            <a href="#"><img src="images/Group.png" width="20px" alt=""></a>
+            <a href="#"><img src="images/notif.png" width="20px" alt=""></a>
+            <a href="#"><img src="images/chat.png" width="25px" alt=""></a>
+
+        </div>
+
+    </nav>
+    <div class="community-icon">
+        <a href="../grad proj/createpost.html"><img class="adding" src="images/gridicons_add-outline.png" alt=""></a>
+    </div>
+    <div class="community-search">
+        <div class="community-search-input">
+            <label for="search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            <input type="text" placeholder="Search person name" id="search" >
+        </div>
+
+    </div>
+    <div class="community-section2">
+        <div class="community-section2-parent">
+            <img src="images/laila.jpg">
+            <h3>Laila Ayman</h3>
+            <h6 class="a">Mansoura</h6>
+            <p> Lorem Ipsum is simply dummy text of the printing and 
+                type setting industry. Lorem Ipsum has been the industry'
+                s standard dummy text ever since the 1500s 6 comments </p>
+            <h6 class="b">6 comments</h6> 
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+            <i class="fa-regular fa-heart"></i>   
+        </div>
+
+    </div>
+    <div class="community-section3">
+        <div class="community-section3-parent">
+            <img src="images/boy1.jpeg">
+            <h3>Mohamed Saeed</h3>
+            <h6 class="a">Mansoura</h6>
+            <p>That will help you in donation process</p>
+
+
+            <h6 class="b">6 comments</h6> 
+            <a href=""><i class="fa-regular fa-comment"></i></a>
+            <i class="fa-solid fa-heart"></i> 
+        </div>
+
+    </div>
+    <!-- هنا صفحه الcomment -->
+    <div class="comment-modal" id="commentModal">
+        <div class="comment-modal-content">
+            <span class="comment-close" id="closeCommentModal">&times;</span>
+            <div class="comment-container">
+                <div class="comment-comment">
+                    <img src="images/laila.jpg" alt="Laila Ayman"  class="comment-img-user-avatar">
+                    <span class="comment-user-name">Laila Ayman</span>
+                    <span class="comment-timestamp">45 minute ago</span>
+                    <div class="comment-text">Thank You</div>
+                    <div class="comment-actions">
+                        <button class="comment-reply-btn">Reply</button>
+                        <button class="comment-like-btn">
+                            <i class="fa-solid fa-heart"></i>  
+                        </button>
+                    </div>
+                
+                </div>
+                
+                <div class="comment-comment">
+                    <img src="images/marwa.jpg" alt="Marwa Ahmed"  class="comment-img-user-avatar">
+                    <span class="comment-user-name">Marwa Ahmed</span>
+                    <span class="comment-timestamp">45 minute ago</span>
+                    <div class="comment-text">Great!</div>
+                    <div class="comment-actions">
+                        <button class="comment-reply-btn">Reply</button>
+                        <button class="comment-like-btn">
+                            <i class="fa-regular fa-heart"></i>  
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="comment-comment">
+                    <img src="images/boy1.jpeg" alt="Ahmed Gamal"  class="comment-img-user-avatar">
+                    <span class="comment-user-name">Ahmed Gamal</span>
+                    <span class="comment-timestamp">45 minute ago</span>
+                    <div class="comment-text">Good Work</div>
+                    <div class="comment-actions">
+                        <button class="comment-reply-btn">Reply</button>
+                        <button class="comment-like-btn">
+                            <i class="fa-solid fa-heart"></i>  
+                        </button>
+                    </div>
+                
+                </div>
+                
+                <div class="comment-comment">
+                    <img src="images/laila.jpg" alt="Sara Mahmoud" class="comment-img-user-avatar">
+                    <span class="comment-user-name">Sara Mahmoud</span>
+                        <span class="comment-timestamp">45 minute ago</span>
+                    
+                </div>
+                
+                <div class="comment-input-container">
+                    <button class="comment-add-btn"><i class="fa-solid fa-plus"></i></button>
+                    <input type="text" class="comment-input" placeholder="">
+                    <button class="comment-emoji-btn">
+                        <i class="fa-regular fa-face-smile"></i>
+                    </button>
+                    <button class="comment-send-btn">
+                        <svg viewBox="0 0 24 24" width="30" height="30">
+                            <path d="M2,21L23,12L2,3V10L17,12L2,14V21Z" fill="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+        document.querySelectorAll('.fa-comment').forEach(icon => {
+            icon.addEventListener('click', function(event) {
+                event.preventDefault(); // عشان ميفتحش لينك فاضي
+                document.getElementById('commentModal').style.display = 'block';
+            });
+        });
+    
+        document.getElementById('closeCommentModal').addEventListener('click', function() {
+            document.getElementById('commentModal').style.display = 'none';
+        });
+    
+        // لو المستخدم ضغط برا المودال
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('commentModal');
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+    
+    
+    
+   
+
+
+    <script src="script.js"></script>
+</body>
+</html>
